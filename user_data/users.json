@@ -1,0 +1,19 @@
+{
+  "users": {
+    "demo": {
+      "password": "demo",
+      "name": "Demo User",
+      "age": 65
+    },
+    "shivang": {
+      "password": "1234",
+      "name": "shivang User",
+      "age": 50
+    },
+    "shakuni": {
+      "password": "12345678",
+      "name": "hello graham bell",
+      "age": 89
+    }
+  }
+}
